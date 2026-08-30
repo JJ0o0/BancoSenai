@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banco Senai</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app">
+        <aside class="sidebar">
+            <h1>Banco Senai</h1>
+            <nav>
+                <button data-page="dashboard">Dashboard</button>
+                <button data-page="agencias">Agências</button>
+                <button data-page="clientes">Clientes</button>
+                <button data-page="contas">Contas</button>
+                <button data-page="carteiras">Carteiras</button>
+                <button data-page="movimentacoes">Movimentações</button>
+                <button data-page="emprestimos">Empréstimos</button>
+            </nav>
+            <button id="logoutButton" class="logout">Sair</button>
+        </aside>
+
+        <main class="content">
+            <header class="topbar">
+                <div>
+                    <h2 id="pageTitle">Dashboard</h2>
+                    <p id="pageSubtitle">Visão geral do Banco Senai</p>
+                </div>
+            </header>
+            <section id="appContent">
+            </section>
+        </main>
+    </div>
+
+    <script src="js/api.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
